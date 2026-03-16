@@ -1,0 +1,87 @@
+# =============================================
+#        ANDROID PROJECT .gitignore
+# =============================================
+
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Build directories
+build/
+app/build/
+*/build/
+
+# Gradle files & cache
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+gradle.properties
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+*.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore & signing files (NEVER upload these)
+*.jks
+*.keystore
+key.properties
+keystore.properties
+
+# Proguard
+proguard/
+proguard-rules.pro
+
+# Log files
+*.log
+logs/
+
+# Dependency directories
+node_modules/
+
+# Firebase / Google Services
+google-services.json
+GoogleService-Info.plist
+
+# NDK
+obj/
+*.so
+
+# Room Database schemas (remove # if you don't want to track)
+# app/schemas/
+
+# Generated files
+R.java
+BuildConfig.java
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment & secrets
+.env
+.env.local
+secrets.xml
+apikeys.xml
+
+# Test results
+test-results/
+androidTest-results/
+
+# Lint reports
+lint-results*
+lint/
+
+# Profiling
+*.hprof
